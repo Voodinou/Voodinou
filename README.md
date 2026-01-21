@@ -1,16 +1,28 @@
-## Hi there 👋
+Hey, I’m Ömer — a software engineer and builder.
 
-<!--
-**Voodinou/Voodinou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like building things from scratch and understanding how they work under the hood.
 
-Here are some ideas to get you started:
+When an idea sticks in my head, I break it down, learn what’s missing, and build it step by step.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m deeply focused on:
+
+- software engineering
+
+- machine learning fundamentals
+
+- system design and turning ideas into real products
+
+I believe in:
+
+- daily discipline
+
+- long-term consistency
+
+- deep work and mastering the fundamentals
+
+Outside of code, I train seriously.
+Gym and calisthenics are part of my lifestyle.
+
+I think long-term.
+I build every day.
+And I’m always improving.
